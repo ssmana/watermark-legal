@@ -9,7 +9,7 @@ Welcome to Watermark App ("the App"). We are committed to protecting your privac
 
 **Our Core Principle:** Your photos, videos, and personal content never leave your device. We do not collect, access, store, or transmit your media files to any external server, and we do not have the ability to view anything you create or process using the App.
 
-**Data Controller:** This policy is provided by **SSManha Ltd**, a company registered in the United Kingdom. Contact: **ssmanhaltd@gmail.com**
+**Data Controller:** This policy is provided by **SSManha Ltd**, a company registered in the United Kingdom. Contact: **support@ssmanha.com**
 
 ## Who Can Use the App
 The App is intended for users aged **13 and over**. We do not knowingly collect any personal data from anyone, including children, as the App does not collect data at all (see below). If you believe a child under 13 has provided us personal information directly (e.g., via email contact), please contact us and we will delete it.
@@ -66,7 +66,7 @@ Where we hold any personal data about you (e.g., emails you've sent us), you hav
 - Request data portability, where applicable;
 - Lodge a complaint with the **Information Commissioner's Office (ICO)** at [ico.org.uk](https://ico.org.uk) if you believe your data protection rights have been violated.
 
-To exercise any of these rights, contact us at **ssmanhaltd@gmail.com**. We will respond within one month, as required by UK GDPR.
+To exercise any of these rights, contact us at **support@ssmanha.com**. We will respond within one month, as required by UK GDPR.
 
 ## Children's Privacy
 The App is designed for general audiences aged 13 and over and is not directed at children under 13. We do not knowingly collect data from children under 13. If you believe a child under 13 has contacted us directly with personal data, please reach out and we will delete it promptly.
@@ -75,7 +75,7 @@ The App is designed for general audiences aged 13 and over and is not directed a
 We may update this Privacy Policy from time to time. Material changes will be notified in-app. Continued use of the App after such changes constitutes acceptance of the updated policy.
 
 ## Contact Us
-**ssmanhaltd@gmail.com**
+**support@ssmanha.com**
 
 ---
 

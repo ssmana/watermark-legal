@@ -72,7 +72,7 @@ These Terms are governed by the laws of **England and Wales**. Any disputes shal
 - **Changes to Terms**: We may update these Terms from time to time. Material changes will be notified in-app; continued use of the App after such changes constitutes acceptance.
 
 ## 15. Contact Us
-For questions about these Terms, contact: **ssmanhaltd@gmail.com**
+For questions about these Terms, contact: **support@ssmanha.com**
 
 ---
 
